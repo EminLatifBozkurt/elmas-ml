@@ -1,0 +1,24 @@
+DATA {'raw_rows': 53940, 'raw_columns': 10, 'duplicate_rows': 146, 'nonpositive_removed': 19, 'clean_rows': 53775, 'train_rows': 43020, 'test_rows': 10755, 'missing_by_column': {'carat': 0, 'cut': 0, 'color': 0, 'clarity': 0, 'depth': 0, 'table': 0, 'price': 0, 'x': 0, 'y': 0, 'z': 0}, 'features': ['carat', 'depth', 'table', 'x', 'y', 'z', 'color', 'clarity'], 'train_test_shared_feature_groups': 0, 'seed': 42, 'sha256': '9574730b03aba241d899c4a97511c5061b19358fab89510774fb6c24168345c4'}
+CLASSIFICATION Dummy_most_frequent
+{'model': 'Dummy_most_frequent', 'cv_f1_mean': np.float64(0.11419080489210368), 'cv_f1_std': np.float64(5.204264251780173e-06), 'train_accuracy': 0.39953509995351, 'train_precision_macro': 0.079907019990702, 'train_recall_macro': 0.2, 'train_f1_macro': 0.11419080520861016, 'test_accuracy': 0.39953509995351, 'test_precision_macro': 0.079907019990702, 'test_recall_macro': 0.2, 'test_f1_macro': 0.11419080520861016}
+CLASSIFICATION RandomForest
+{'model': 'RandomForest', 'cv_f1_mean': np.float64(0.7350231337370271), 'cv_f1_std': np.float64(0.0035711772909510194), 'train_accuracy': 0.9200139470013947, 'train_precision_macro': 0.9382776882469338, 'train_recall_macro': 0.9137819854088732, 'train_f1_macro': 0.924631628534516, 'test_accuracy': 0.7606694560669456, 'test_precision_macro': 0.7669925167946335, 'test_recall_macro': 0.7219705926252904, 'test_f1_macro': 0.7371409997951294}
+CLASSIFICATION ANN_32
+{'model': 'ANN_32', 'cv_f1_mean': np.float64(0.7231151730397929), 'cv_f1_std': np.float64(0.003998907425646846), 'train_accuracy': 0.7706183170618317, 'train_precision_macro': 0.7650397201663408, 'train_recall_macro': 0.7214865256132952, 'train_f1_macro': 0.7405254685141202, 'test_accuracy': 0.7718270571827057, 'test_precision_macro': 0.7694095400410147, 'test_recall_macro': 0.7261215603963525, 'test_f1_macro': 0.7450815282546996, 'epochs': 122}
+CLASSIFICATION ANN_64_32
+{'model': 'ANN_64_32', 'cv_f1_mean': np.float64(0.7449059313562456), 'cv_f1_std': np.float64(0.005469651980272759), 'train_accuracy': 0.7854486285448629, 'train_precision_macro': 0.7796810591397537, 'train_recall_macro': 0.7602264872412744, 'train_f1_macro': 0.7682007780890375, 'test_accuracy': 0.7780567178056718, 'test_precision_macro': 0.7730093003331822, 'test_recall_macro': 0.7511754618951317, 'test_f1_macro': 0.7600186916206928, 'epochs': 78}
+REGRESSION Dummy_mean
+{'model': 'Dummy_mean', 'cv_rmse_mean': np.float64(3973.9976683120804), 'cv_rmse_std': np.float64(36.50833881479353), 'train_mae': 3016.8832000717125, 'train_mse': 15793160.891698804, 'train_rmse': np.float64(3974.0610075461605), 'train_r2': 0.0, 'train_mape_pct': np.float64(187.31436380420973), 'test_mae': 3057.0960293321455, 'test_mse': 16264835.90496052, 'test_rmse': np.float64(4032.9686218665925), 'test_r2': -0.0003741446957845618, 'test_mape_pct': np.float64(185.83102309984156)}
+REGRESSION LinearRegression
+{'model': 'LinearRegression', 'cv_rmse_mean': np.float64(1071.878010225863), 'cv_rmse_std': np.float64(12.041972376840022), 'train_mae': 710.1819515158863, 'train_mse': 1147845.1636056565, 'train_rmse': np.float64(1071.3753607422827), 'train_r2': 0.9273201120740189, 'train_mape_pct': np.float64(37.82026680924931), 'test_mae': 722.7340162696072, 'test_mse': 1196012.8854589264, 'test_rmse': np.float64(1093.623740350824), 'test_r2': 0.9264388294891306, 'test_mape_pct': np.float64(37.74155724878257)}
+REGRESSION RandomForestRegressor
+{'model': 'RandomForestRegressor', 'cv_rmse_mean': np.float64(563.2252974544177), 'cv_rmse_std': np.float64(11.298383507640601), 'train_mae': 134.39136673802645, 'train_mse': 79472.29557642533, 'train_rmse': np.float64(281.9083105841779), 'train_r2': 0.9949679297183506, 'train_mape_pct': np.float64(3.3306679182372676), 'test_mae': 287.3431898681281, 'test_mse': 341372.1983889924, 'test_rmse': np.float64(584.2706550811811), 'test_r2': 0.9790037893415109, 'test_mape_pct': np.float64(6.783964525007348)}
+CLUSTERING
+K 2 silhouette 0.3190292722675792
+K 3 silhouette 0.23525358851346137
+K 4 silhouette 0.23628767945482557
+K 5 silhouette 0.1775195996935924
+K 6 silhouette 0.15122512013560732
+K 7 silhouette 0.1457450055390315
+K 8 silhouette 0.13169275050776244
+FINISHED {'selected_classifier': 'ANN_64_32', 'selected_regressor': 'RandomForestRegressor', 'selected_k': 2, 'silhouette_sample_size': 3000, 'runtime_seconds': 119.37445640563965, 'python': '3.12.10', 'sklearn': '1.10.0', 'numpy': '2.5.5', 'pandas': '2.3.3', 'warnings': []}

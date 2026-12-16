@@ -1,0 +1,12 @@
+{
+  "selected_classifier": "ANN_64_32",
+  "selected_regressor": "RandomForestRegressor",
+  "selected_k": 2,
+  "silhouette_sample_size": 3000,
+  "runtime_seconds": 119.37445640563965,
+  "python": "3.12.10",
+  "sklearn": "1.10.0",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "warnings": []
+}
